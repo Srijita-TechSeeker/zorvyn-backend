@@ -64,3 +64,12 @@ PORT=5000
 3. Run the server
 
 node src/app.js
+
+
+## API Testing
+
+I tested the APIs using Postman.
+
+For protected routes, I used headers like:
+
+role: admin
